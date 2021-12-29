@@ -1,2 +1,3 @@
-* [Home](https://github.com/SnickCH/InsurgencySandstormDedicatedServer.wiki.git)
-* [docker](https://github.com/SnickCH/InsurgencySandstormDedicatedServer.wiki.git)
+* [Home](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/)
+* [docker](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/docker)
+* [docker](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/docker)
