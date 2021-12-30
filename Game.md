@@ -19,3 +19,4 @@ Enter the Maps you wanna play
 
 # Admins.txt
 Enter the Steam64 ID for the User who should have ingame admin rights.
+You can get your SteamID here https://www.steamidfinder.com/
