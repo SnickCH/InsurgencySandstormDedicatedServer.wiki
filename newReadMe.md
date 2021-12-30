@@ -128,7 +128,11 @@ The following parameter which is used here makes sure, the container is always s
 ```
 
 
-## How to get the image
+## How to get the docker image
+
+Run this command to download the image. The script we provide will download it anyway if it's not exist.
+
+``` docker pull snickch/insurgencysandstormdedicatedserver ```
 
 ## Update(s)
 
