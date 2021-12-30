@@ -3,3 +3,7 @@
   * [InsurgencyMetaData](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/InsurgencyMetaData)
 * [docker](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/docker)
   * [update the container](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/updates)
+* [Game](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/Game)
+  * [tl;dr](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/tldr)
+  * [Rcon](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/Rcon)
+* [Troubleshooting](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/Troubleshooting)
