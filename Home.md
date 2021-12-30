@@ -2,7 +2,7 @@ We will provide you with more information about the single parts of the project 
 
 * [Home](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/)
 * [requirements](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/requirements)
-  * [InsurgencyMetaData](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/InsurgencyMetaData)
+  * [InsurgencyMetaData](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/InsurgencyMetaData)
 * [docker](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/docker)
   * [update the container](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/updates)
 * [Game](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/Game)
