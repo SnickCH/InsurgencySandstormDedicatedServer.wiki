@@ -1,4 +1,5 @@
 * [Home](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/)
 * [requirements](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/requirements)
+  * [InsurgencyMetaData](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/InsurgencyMetaData)
 * [docker](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/docker)
   * [update the container](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/updates)
