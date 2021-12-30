@@ -18,7 +18,8 @@ _/home/gameadmin/insurgeny/_
 
 ## 3. make the _start_survival.sh_ executable 
 
-Use  ```chmod +x``` on _start_survival.sh_ 
+Use  ```chmod +x``` on _start_survival.sh_   
+```chmod +x start_survival.sh```
 
 ## 4. Change permissions
 
@@ -26,13 +27,7 @@ You will need to adjust the Permissions
 
 ``` chown gameadmin:gameadmin Game.ini Mods Engine.ini Admins.txt Mods.txt MapCycle.txt ```
 
-
-```chmod +x start_survival.sh```
-
-So you can just run the script with ```./start_survival.sh.sh``` in your linux console
-
-
-## 6. Change the values of the variables
+## 5. Change the values of the variables
 
 in _start_survival.sh_   
 ```GAMEPORT```  
@@ -45,12 +40,12 @@ in _[Game.ini](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/blo
 ```Password``` for Rcon   
 ```ServerHostname```
 
-## 7. make a Port Fowarding
+## 6. make a Port Fowarding
 
 https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/requirements#port-forwarding   
 ```GAMEPORT```  
 ```QUERRYPORT```
 
-## 8. Start the Server
+## 7. Start the Server
 
 Type _start_survival.sh_ in your linux console
