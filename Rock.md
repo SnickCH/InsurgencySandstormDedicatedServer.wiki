@@ -1,0 +1,11 @@
+# RCON
+With Rcon you can remote manage your server, change maps, ban user, etc.
+We recommend this tool. [ISRT on GitHub](https://github.com/olli-e/ISRT) or [ISRT Website](https://www.isrt.info/)
+Add this to your ``` Game.ini ``` and change the ports, add a password. Make sure that this is the same port (rcon) as in the script (variable: $RCONPORT).
+```
+[Rcon]
+bEnabled=True
+Password=superStrongPassword
+ListenPort=22722
+bAllowConsoleCommands=True
+```
