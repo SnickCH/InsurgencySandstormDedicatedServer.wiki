@@ -25,7 +25,9 @@ Use  ```chmod +x``` on _start_survival.sh_
 
 You will need to adjust the Permissions 
 
-``` chown gameadmin:gameadmin Game.ini Mods Engine.ini Admins.txt Mods.txt MapCycle.txt ```
+replace user and usergroup with your setup. Normaly both are just your username. If your user is "gameadmin" you use "gameadmin:gameadmin"
+
+``` chown user:usergroup Game.ini Mods Engine.ini Admins.txt Mods.txt MapCycle.txt ```
 
 ## 5. Change the values of the variables
 
