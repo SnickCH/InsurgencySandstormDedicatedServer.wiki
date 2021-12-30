@@ -151,7 +151,7 @@ docker run -d --restart=always --name watchtower --volume /var/run/docker.sock:/
 
 This is the docker-compose.yml file, if you like to use docker-compose instad of docker run. If you use the above command to run watchtower, you don't need this yml file. If you don't know what docker-compose is or how to use it, stick to the above command to run watchtower
 
-```
+```yaml
 version: "3" 
 services:
    watchtower:
