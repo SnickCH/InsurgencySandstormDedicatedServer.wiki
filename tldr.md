@@ -1,5 +1,6 @@
-# tl;dr 
-all you need to know for the quick launch
+# How to launch the Server tl;dr 
+
+All you need to know for the quick launch!
 If you just wanna run the Server without reading the whole [docu](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/) it's okay. (Read it another day)
 
 I suggest, you create a ```restart.sh``` script and make it executable ```chmod +x```. 
