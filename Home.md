@@ -1,3 +1,2 @@
-Welcome to the InsurgencySandstormDedicatedServer wiki!
-
-We will provide you more information about the single parts here.
+We will provide you with more information about the single parts of the project here.
+please navigate with the sidebar
