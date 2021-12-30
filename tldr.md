@@ -1,79 +1,55 @@
-# How to launch the Server tl;dr 
+# How to launch the Server - tl;dr 
 
-All you need to know for the quick launch!
-If you just wanna run the Server without reading the whole [docu](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/) it's okay. (Read it another day)
-
-I suggest, you create a ```restart.sh``` script and make it executable ```chmod +x```. 
-
-```chmod +x restart.sh```
-
-So you can just run the script with ```./restart.sh``` in your linux console
+All you need to know for the quick launch!   
+If you just wanna run the Server without reading the whole [documentaion](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/) it's okay. (Read it another day)
 
 
-Full syntax example for Linux (docker), if you create a ```./restart.sh``` script. You can copy this 1:1 and only have to adjust the variables
-```
-#Set the container Name, every Container need an unique name (not the GameServer Name)
-CNAME=is_myfirstserver
+## 1. You need a Linux Host for the docker container
 
-#Optional: if a container with the name sandstorm exist, it will be stopped and deleted
-echo docker container will be stopped
-docker stop $CNAME
-echo docker container will be removed
-docker rm $CNAME
+[more info](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/requirements#server)   
+For this example the Linux-user ist _gameadmin_ and the game-root-folder is _/home/gameadmin/insurgeny/_
 
-#Path to folder where the configs are stored
-CONFDIR=/home/gameadmin/insurgency
+## 2. Copy example files
+ 
+Copy all files from the [Example](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/tree/master/Examples/Survival_Mods) in your home folder.
 
-#Path to folder where the mods should be stored
-MODS=/home/gameadmin/insurgency/Mods
+_/home/gameadmin/insurgeny/_
 
-#The image that should be used. Don't change it ;)
-IMAGE=snickch/insurgencysandstormdedicatedserver:latest
+## 3. make the _start_survival.sh_ executable 
 
-#Set the Gameserver Name
-HNAME="[Sn!ck[CH]] my First InsurgencySandstrom Gameserver"
+Use  ```chmod +x``` on _start_survival.sh_ 
 
-#Set your tokens you get from the next two Pages
-#https://gamestats.sandstorm.game/
-#https://steamcommunity.com/dev/managegameservers App-ID:581320
-GSLTTOKEN="XXXXXXXX"
-GAMESTATSTOKEN="XXXXXXXX"
+## 4. Change permissions
 
-#Set your mutators for the server you will get it from https://mod.io
-#You need an API-Key from https://mod.io/apikey/ which goes to the Engine.ini 
-MUTATORS="XXX,YYY,ZZZ"
+You will need to adjust the Permissions 
 
-#Set the map which should be used on start (ModDownloadTravelTo makes sure your mods are started with the first map and the MaxPlayer you want)
-MAP="Precinct?Scenario=Scenario_Precinct_Checkpoint_Security?lighting=day"
+``` chown gameadmin:gameadmin Game.ini Mods Engine.ini Admins.txt Mods.txt MapCycle.txt ```
 
-#Set maximal players
-MAXPlayers=20
 
-#Do not change the next 2 Variables
-TMP="?MaxPlayers="
-MODTRAVEL=$MAP$TMP$MAXPlayers
+```chmod +x start_survival.sh```
 
-#RCON Config
-RCONPORT=22722
+So you can just run the script with ```./start_survival.sh.sh``` in your linux console
 
-#Here you can adjust the game ports (Multiple Server need unique Ports)
-GAMEPORT=27102
-QUERRYPORT=27131
 
-#Here starts the script, you shouldn't change anything here, you can all do with the variables above
-echo start docker container
-docker run -d --restart=always --name $CNAME -p $GAMEPORT:$GAMEPORT/tcp -p $GAMEPORT:$GAMEPORT/udp -p $QUERRYPORT:$QUERRYPORT/tcp -p $QUERRYPORT:$QUERRYPORT/udp -p $RCONPORT:$RCONPORT -p $RCONPORT:$RCONPORT/udp \
---volume $CONFDIR/Game.ini:/home/steam/steamcmd/sandstorm/Insurgency/Saved/Config/LinuxServer/Game.ini:ro \
---volume $CONFDIR/Engine.ini:/home/steam/steamcmd/sandstorm/Insurgency/Saved/Config/LinuxServer/Engine.ini:ro \
---volume $CONFDIR/Admins.txt:/home/steam/steamcmd/sandstorm/Insurgency/Config/Server/Admins.txt:ro \
---volume $CONFDIR/Mods.txt:/home/steam/steamcmd/sandstorm/Insurgency/Config/Server/Mods.txt:ro \
---volume $CONFDIR/MapCycle.txt:/home/steam/steamcmd/sandstorm/Insurgency/Config/Server/MapCycle.txt:ro \
---volume $MODS/:/home/steam/steamcmd/sandstorm/Insurgency/Mods \
-$IMAGE ./InsurgencyServer-Linux-Shipping -Port=$GAMEPORT -QueryPort=$QUERRYPORT \
--Mods \
--Rcon \
--Hostname="$HNAME" \
--Mutators=$MUTATORS \
--ModDownloadTravelTo=$MODTRAVEL \
--GSLTToken=$GSLTTOKEN  -GameStatsToken=$GAMESTATSTOKEN
-```
+## 6. Change the values of the variables
+
+in _start_survival.sh_   
+```GAMEPORT```  
+```QUERRYPORT```
+
+in _[Engine.ini](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/blob/master/Examples/Survival_Mods/Engine.ini)_   
+mod.io API-Key https://mod.io/apikey/
+
+in _[Game.ini](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/blob/master/Examples/Survival_Mods/Game.ini)_   
+```Password``` for Rcon   
+```ServerHostname```
+
+## 7. make a Port Fowarding
+
+https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/requirements#port-forwarding   
+```GAMEPORT```  
+```QUERRYPORT```
+
+## 8. Start the Server
+
+Type _start_survival.sh_ in your linux console
