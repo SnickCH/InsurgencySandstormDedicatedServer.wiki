@@ -3,7 +3,7 @@
 ## Server
 You can run a VM with Ubuntu Server https://ubuntu.com/download/server
 
-This server comes with pre-installed Docker runtime (you need to select it in the installation wizard). 
+This server comes with pre-installed Docker runtime (you need to select it in the installation wizard).  
 Give your Server at least 30GB Storage and 4-8GB Memory.
 
 ## Port Forwarding
