@@ -6,8 +6,9 @@ If you just wanna run the Server without reading the whole [documentaion](https:
 
 ## 1. You need a Linux Host for the docker container
 
-[more info](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/requirements#server)   
-For this example the Linux-user ist _gameadmin_ and the game-root-folder is _/home/gameadmin/insurgeny/_
+For this example the Linux-user ist _gameadmin_ and the game-root-folder is _/home/gameadmin/insurgeny/_   
+[requirements](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/requirements#server)   
+
 
 ## 2. Copy example files
  
