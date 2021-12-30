@@ -2,7 +2,9 @@
 all you need to know for the quick launch
 If you just wanna run the Server without reading the whole [docu](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/) it's okay. (Read it another day)
 
-I suggest, you create a "start.sh" script and make it executable ```chmod +x```. So you can just run the script with ```./restart.sh``` in your linux console
+I suggest, you create a ```restart.sh``` script and make it executable ```chmod +x```. So you can just run the script with ```./restart.sh``` in your linux console
+
+```chmod +x restart.sh```
 
 
 Full syntax example for Linux (docker), if you create a ```./restart.sh``` script. You can copy this 1:1 and only have to adjust the variables
