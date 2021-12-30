@@ -5,6 +5,6 @@
   * [update the container](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/updates)
 * [Game](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/Game)
   * [tl;dr](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/tldr)
-  * [Game.ini](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/gameini)
+  * [Game.ini](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/game.ini)
   * [Rcon](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/Rcon)
 * [Troubleshooting](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/Troubleshooting)
