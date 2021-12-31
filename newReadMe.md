@@ -252,6 +252,8 @@ MaxSpectators=0
 #### Engine.ini
 #### Mods.txt
 #### Admins.txt
+
+Enter the [SteamID64](https://www.steamidfinder.com/) of the Steam Account you want to be in-Game Admin.
 #### MapCycle.txt
 
 ---
