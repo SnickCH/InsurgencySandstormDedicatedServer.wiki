@@ -17,26 +17,26 @@ Here you can check the last update on the container (yes, the project is still m
 
 All you need to know for the quick start, read the rest another day. It's okay!
 
-#### 1. You need a Linux Host for the docker container
+### 1. You need a Linux Host for the docker container
 
 For this example the Linux-user ist _gameadmin_ and the game-root-folder is _/home/gameadmin/insurgeny/_   
 Server [requirements](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/requirements#server)   
 
 
-#### 2. Copy the Example
+### 2. Copy the Example
  
 Copy all files from the [Example](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/tree/master/Examples/Survival_Mods) in your home folder.
 
 _/home/gameadmin/insurgeny/_
 
-#### 3. Make the script executable 
+### 3. Make the script executable 
 
 Use  ```chmod +x``` on _start_survival.sh_   
 ```console
 chmod +x start_survival.sh
 ```
 
-#### 4. Change permissions
+### 4. Change permissions
 
 You will need to adjust the Permissions 
 
@@ -46,7 +46,7 @@ replace user and usergroup with your setup. Normaly both are just your username.
 chown user:usergroup Game.ini Mods Engine.ini Admins.txt Mods.txt MapCycle.txt 
 ```
 
-#### 5. Change the values of the variables
+### 5. Change the values of the variables
 
 in _start_survival.sh_   
 ```GSLTTOKEN```   
@@ -61,11 +61,11 @@ in _[Game.ini](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/blo
 ```Password``` for Rcon   
 ```ServerHostname```
 
-#### 6. make a Port Fowarding
+### 6. make a Port Fowarding
 
 Setup a Port Fowarding for these Ports ```GAMEPORT``` ```QUERRYPORT```
 
-#### 7. Start the Server
+### 7. Start the Server
 
 Type the command in the console to start the server.
 ```console 
@@ -224,6 +224,8 @@ ListenPort=22722
 bAllowConsoleCommands=True
 ```
 ### Demo Servers
+
+Feel free to test it
 * [AUT] n0ri's Leberkas-Palace #1<Checkpoint only>
 * [AUT] n0ri's Leberkas-Palace #2<testing - NO stable Gameplay>
 * [AUT] n0ri's Leberkas-Palace #3<Survival only>
