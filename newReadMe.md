@@ -223,6 +223,11 @@ Password=superStrongPassword
 ListenPort=22722
 bAllowConsoleCommands=True
 ```
+### Demo Servers
+* [AUT] n0ri's Leberkas-Palace #1<Checkpoint only>
+* [AUT] n0ri's Leberkas-Palace #2<testing - NO stable Gameplay>
+* [AUT] n0ri's Leberkas-Palace #3<Survival only>
+* [AUT] n0ri's Leberkas-Palace #4<Survival Vanilla>
 
 ### Files
 #### Game.ini
