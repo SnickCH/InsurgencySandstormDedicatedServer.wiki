@@ -254,7 +254,10 @@ MaxSpectators=0
 #### Admins.txt
 
 Enter the [SteamID64](https://www.steamidfinder.com/) of the Steam Account you want to be in-Game Admin.
+
 #### MapCycle.txt
+
+Change the Maps you wanna play here. If you add a new Map by mod, you need to enter it here as well.
 
 ---
 
