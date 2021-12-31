@@ -32,7 +32,9 @@ _/home/gameadmin/insurgeny/_
 #### 3. Make the script executable 
 
 Use  ```chmod +x``` on _start_survival.sh_   
-```chmod +x start_survival.sh```
+```console
+chmod +x start_survival.sh
+```
 
 #### 4. Change permissions
 
@@ -40,7 +42,9 @@ You will need to adjust the Permissions
 
 replace user and usergroup with your setup. Normaly both are just your username. If your user is "gameadmin" you use "gameadmin:gameadmin"
 
-``` chown user:usergroup Game.ini Mods Engine.ini Admins.txt Mods.txt MapCycle.txt ```
+```console 
+chown user:usergroup Game.ini Mods Engine.ini Admins.txt Mods.txt MapCycle.txt 
+```
 
 #### 5. Change the values of the variables
 
@@ -63,8 +67,10 @@ Setup a Port Fowarding for these Ports ```GAMEPORT``` ```QUERRYPORT```
 
 #### 7. Start the Server
 
-Type _start_survival.sh_ in your linux console
-
+Type the command in the console to start the server.
+```console 
+start_survival.sh
+```
 ---
 
 ## Where to run the Docker Container
@@ -77,53 +83,53 @@ To make it a bit easier for you to start with Docker, we made a few examples on 
 
 Get logs from the container (example: on watchtower you can check the next run)
 "docker logs containername" gives you the output on what is going on inside the container named "watchtower"
-```
+```console
 docker logs watchtower
 ```
 This should give you something similar to 
-```
+```console
 time="2021-12-28T10:46:28Z" level=info msg="Watchtower 1.3.0\nUsing no notifications\nChecking all containers (except explicitly disabled with label)\nScheduling first run: 2021-12-29 10:00:00 +0000 UTC\nNote that the first check will be performed in 23 hours, 13 minutes, 31 seconds"
 ```
 
 For the sandstorm server (named sandstorm) with many logs you can limit it to the last 20 lines
 
-```
+```console
 docker logs --tail=20 sandstorm
 ```
 
 Stop a container named "sandstorm"
-```
+```console
 docker stop sandstorm
 ```
 
 Delete a stopped container named "sandstorm"
-```
+```console
 docker rm sandstorm
 ```
 
 show the status of all containers
-```
+```console
 docker ps
 ```
 
 show the LIVE stats of all containers (CPU, Memory, Traffic,...)
-```
+```console
 docker stats
 ```
 
 show all docker images that are localy available. Here you get the ImageID for the next command
-```
+```console
 docker images -a
 ```
 
 Delete a specific docker image (not needed with watchtower)
-```
+```console
 docker image rm ImageID
 ```
 
 The following parameter which is used here makes sure, the container is always started on server reboot where the container is running and also restarts the container if inside the container the gamen crashes or shutsdown
 
-```
+```console
 --restart=always
 ```
 
@@ -132,7 +138,9 @@ The following parameter which is used here makes sure, the container is always s
 
 Run this command to download the image. The script we provide will download it anyway if it's not exist.
 
-``` docker pull snickch/insurgencysandstormdedicatedserver ```
+```console 
+docker pull snickch/insurgencysandstormdedicatedserver
+```
 
 ## Update(s)
 
@@ -144,7 +152,7 @@ Example of my docker-compose.yml for watchtower. Make sure you use the correct "
 
 This is a single command that starts watchtower. It will check for new images, download them (if available) and then restart all containers that have new images available. In my example this is done at 21:11:10 (9pm,11min and 10seconds) to show you how to use the schedule parameter. The schedule parameter is the only thing you should change, use the rest 1:1.
 
-```
+```console
 docker run -d --restart=always --name watchtower --volume /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --schedule="10 11 21 * * *" --cleanup --rolling-restart --include-stopped --revive-stopped
 ```
 
@@ -208,7 +216,7 @@ You can use these Examples for running different Game Modes.
 With Rcon you can remote manage your server, change maps, ban user, etc.
 We recommend this tool. [ISRT on GitHub](https://github.com/olli-e/ISRT) or [ISRT Website](https://www.isrt.info/)
 Add this to your ``` Game.ini ``` and change the ports, add a password. Make sure that this is the same port (rcon) as in the script (variable: ```RCONPORT```).
-```
+```ini
 [Rcon]
 bEnabled=True
 Password=superStrongPassword
@@ -220,13 +228,15 @@ bAllowConsoleCommands=True
 #### Game.ini
 
 **Servername in Game Search**  
-```
+
+```ini
 [/Script/Insurgency.INSGameMode]
 ServerHostname="[sn!ck[CH]] my first Insurgency Server"
 Rulesets = ""
 ```
 **MaxPlayers for the Server**  
-```
+
+```ini
 [/Script/Engine.GameSession]
 MaxPlayers=20
 MaxSpectators=0
@@ -245,13 +255,13 @@ MaxSpectators=0
 
 If your server doesn't start with Mods or without settings, make sure that all the files (```Game.ini``` etc.) and the "Mods" Folder have the correct user permission. You can change the permissions with the ```chwon``` command. Make sure you replace USER and GROUP with your information.
 
-```
+```console
 chown USER:GROUP Game.ini Mods Engine.ini Admins.txt Mods.txt MapCycle.txt
 ```
 
 Example how it should look, if your user is debian with the group debian
 
-```
+```console
 -rw-r--r-- 1 debian debian   87 Dec 13 17:10 Admins.txt
 -rw-r--r-- 1 debian debian 1.8K Dec 14 15:20 Engine.ini
 -rw-r--r-- 1 debian debian  22K Dec 21 19:12 Game.ini
@@ -260,7 +270,7 @@ Example how it should look, if your user is debian with the group debian
 ```
 
 How it looked when it was wrong, because I created the Admins.txt with root
-```
+```console
 -rw-r--r-- 1 root   root     87 Dec 13 17:10 Admins.txt
 -rw-r--r-- 1 debian debian 1.8K Dec 14 15:20 Engine.ini
 -rw-r--r-- 1 debian debian  22K Dec 21 19:12 Game.ini
