@@ -291,6 +291,11 @@ How it looked when it was wrong, because I created the Admins.txt with root
 -rw-r--r-- 1 debian debian   82 Dec 14 17:22 Mods.txt
 ```
 
+### Filesize Issue
+
+You run out of space on your Ubuntu Server but you gave it 40GB space?
+Maybe there ist some bad LVM setting.
+This worked on my machine (20.04.3). [Ubuntu Server 18.04 LVM out of space with improper default partitioning](https://askubuntu.com/a/1117523)
  ---
 
 ## Project status
