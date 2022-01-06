@@ -297,7 +297,7 @@ You run out of space on your Ubuntu Server but you gave it 40GB space?
 Maybe there ist some bad LVM setting. This worked on my machine (20.04.3).    
 [Ubuntu Server 18.04 LVM out of space with improper default partitioning](https://askubuntu.com/a/1117523)
  
-### generic start issue of container
+### Generic ```command not found``` Issue
 
 if your message looks like this, there could be an issue with the start file itself and the linebreaks in it.
 
@@ -335,7 +335,7 @@ start_deathmatch.sh: ASCII text, with CRLF line terminators
 start_checkpoint.sh: ASCII text
 ```
 
-Create a new file with ```console nano newfilename.sh ``` and copy the content from old one in this.
+Create a new file with ```nano newfilename.sh ``` and copy the content from old one in this.
 
 
 ---
