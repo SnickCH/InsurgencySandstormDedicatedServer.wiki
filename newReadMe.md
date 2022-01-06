@@ -297,6 +297,47 @@ You run out of space on your Ubuntu Server but you gave it 40GB space?
 Maybe there ist some bad LVM setting. This worked on my machine (20.04.3).    
 [Ubuntu Server 18.04 LVM out of space with improper default partitioning](https://askubuntu.com/a/1117523)
  
+### generic start issue of container
+
+if your message looks like this, there could be an issue with the start file itself and the linebreaks in it.
+
+```console
+gameadmin@isdsdocker:~/insurgency$ . start_deathmatch.sh
+docker container will be stopped
+Error response from daemon: No such container: isd_deathmatch
+docker container will be removed
+Error: No such container: isd_test2
+start docker container
+"docker run" requires at least 1 argument.
+See 'docker run --help'.
+
+Usage:  docker run [OPTIONS] IMAGE [COMMAND] [ARG...]
+
+Run a command in a new container
+--volume: command not found
+--volume: command not found
+--volume: command not found
+--volume: command not found
+--volume: command not found
+--volume: command not found
+: No such file or directoryndstormdedicatedserver:latest
+-Rcon: command not found
+-Mods: command not found
+: command not found
+: command not foundo=Ministry?Scenario=Scenario_Ministry_Checkpoint_Security?lighting=day
+: command not foundD2594252345243527BCB34524A46
+```
+As you see below the file which doesn't work has [CRLF](https://en.wikipedia.org/wiki/Newline#Representation) in it.
+
+```console
+gameadmin@isdsdocker:~/insurgency$ file start_deathmatch.sh start_checkpoint.sh
+start_deathmatch.sh: ASCII text, with CRLF line terminators
+start_checkpoint.sh: ASCII text
+```
+
+Create a new file with ```console nano newfilename.sh ``` and copy the content from old one in this.
+
+
 ---
 
 ## Project status
