@@ -132,8 +132,8 @@ See! Easy: [Go to Real Cool Heading section](#real-cool-heading)
 .   
 
 
-   
-#Real Cool Heading  
+<a name="Real Cool Heading"></a>   
+# Real Cool Heading  
 This is a real cool heading with some real cool content.
 
 
