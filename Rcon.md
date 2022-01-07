@@ -19,7 +19,7 @@ bAllowConsoleCommands=True
 .    
 Here is an [example label].
 
-  [example label]: #the-anchor-name-or-id "Optional title for mouse hover"
+  [example label]: #5 "Optional title for mouse hover"
 
 
 
