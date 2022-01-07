@@ -132,7 +132,7 @@ See! Easy: [Go to Real Cool Heading section](#real-cool-heading)
 .   
 
 
-<a name="Real Cool Heading"></a>   
+<a name="real-cool-heading"></a>   
 Real Cool Heading  
 This is a real cool heading with some real cool content.
 
