@@ -19,7 +19,7 @@ bAllowConsoleCommands=True
 .    
 Here is an [example label].
 
-  [example label]: #5 "Optional title for mouse hover"
+  [example label]: #2 "Optional title for mouse hover"
 
 
 
