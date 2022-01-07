@@ -145,7 +145,7 @@ Here is an [example label].
 
 .
 
-# 1
+# 1 #
 
 test
 .
