@@ -38,7 +38,7 @@ Server [requirements](#requirements)
  
 Copy all files from the [Example](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/tree/master/Examples/Survival_Mods) in your home folder.
 
-_/home/gameadmin/insurgeny/_
+_/home/gameadmin/insurgeny/survival_
 
 ### 3. Make the script executable 
 
@@ -59,14 +59,16 @@ chown user:usergroup Game.ini Mods Engine.ini Admins.txt Mods.txt MapCycle.txt
 
 ### 5. Change the values of the variables
 
-in _start_survival.sh_   
+Where to get the [Tokens](#tokens)
+
+in _[start_survival.sh](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/blob/master/Examples/Survival_Mods/start_survival.sh)_   
 ```GSLTTOKEN```   
 ```GAMESTATSTOKEN```  
 ```GAMEPORT```   
 ```QUERRYPORT```
 
 in _[Engine.ini](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/blob/master/Examples/Survival_Mods/Engine.ini)_   
-mod.io API-Key https://mod.io/apikey/
+mod.io API-Key
 
 in _[Game.ini](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/blob/master/Examples/Survival_Mods/Game.ini)_   
 ```Password``` for Rcon   
@@ -165,6 +167,8 @@ Example of my docker-compose.yml for watchtower. Make sure you use the correct "
 
 This is a single command that starts watchtower. It will check for new images, download them (if available) and then restart all containers that have new images available. In my example this is done at 21:11:10 (9pm,11min and 10seconds) to show you how to use the schedule parameter. The schedule parameter is the only thing you should change, use the rest 1:1.
 
+> **_NOTE:_**  The Image has about 3.9GB Make sure your download plan is capable of this.
+
 ```console
 docker run -d --restart=always --name watchtower --volume /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower --schedule="10 11 21 * * *" --cleanup --rolling-restart --include-stopped --revive-stopped
 ```
@@ -197,26 +201,42 @@ The script above run at 21:11:10 every day in the whole year (9pm,11min and 10se
 
 ## Game realted  topics
 
+<a name="tokens"></a>
 ### Game Tokens
 
 You need 3 Tokens to run the Server properly.
 
+
+   
+```GSLTTOKEN```   
+```GAMESTATSTOKEN```  
+```GAMEPORT```   
+```QUERRYPORT```
+
+
+
 ##### GSLTTOKEN
 
-This Token comes from Steam and verify you as Insurgency Sandstorm Server
+This Token comes from Steam and verify you as Insurgency Sandstorm Server   
+in _[start_survival.sh](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/blob/master/Examples/Survival_Mods/start_survival.sh)_   
 https://steamcommunity.com/dev/managegameservers   
 App-ID:581320   
 ```GSLTTOKEN="XXXXXXXX"```
 
 ##### GAMESTATSTOKEN
-This Token enables official XP gain
+This Token enables official XP gain     
+in _[start_survival.sh](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/blob/master/Examples/Survival_Mods/start_survival.sh)_   
 https://gamestats.sandstorm.game/    
 ```GAMESTATSTOKEN="XXXXXXXX"```
 
 ##### MOD.IO
 
-For running custom Mods or Maps you need to Login to https://mod.io
-The API-Key from https://mod.io/apikey/ goes to the ```Engine.ini```
+For running custom Mods or Maps.   
+in _[Engine.ini](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/blob/master/Examples/Survival_Mods/Engine.ini)_    
+https://mod.io/apikey/   
+```AccessToken=XXXXXXXXXXXXXXX```    
+```bHasUserAcceptedTerms=True```    
+
 
 ### Examples
 
@@ -227,7 +247,8 @@ You can use these Examples for running different Game Modes.
 ### RCON
 
 With Rcon you can remote manage your server, change maps, ban user, etc.
-We recommend this tool. [ISRT on GitHub](https://github.com/olli-e/ISRT) or [ISRT Website](https://www.isrt.info/)
+We recommend this tool.  
+[ISRT on GitHub](https://github.com/olli-e/ISRT) or [ISRT Website](https://www.isrt.info/)
 Add this to your ``` Game.ini ``` and change the ports, add a password. Make sure that this is the same port (rcon) as in the script (variable: ```RCONPORT```).
 ```ini
 [Rcon]
@@ -241,7 +262,7 @@ bAllowConsoleCommands=True
 Feel free to test it
 
 * [AUT] n0ri's Leberkas-Palace #1\<Checkpoint Mods>
-* [AUT] n0ri's Leberkas-Palace #2\<testing - NO stable Gameplay>
+* [AUT] n0ri's Leberkas-Palace #2\<Outpost Mods>
 * [AUT] n0ri's Leberkas-Palace #3\<Survival Mods>
 * [AUT] n0ri's Leberkas-Palace #4\<Survival Vanilla>
 
@@ -264,7 +285,14 @@ MaxSpectators=0
 ```
 
 #### Engine.ini
+
+Here goes the mod.io API-Key and some mods (Medic Demo) requires some additional setup here.
+
 #### Mods.txt
+
+In this File you need to add the Mod-IDs from https://mod.io
+Some mods require Mutators add to the ```MUTATORS=``` in _[start_survival.sh](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/blob/master/Examples/Survival_Mods/start_survival.sh)_ 
+
 #### Admins.txt
 
 Enter the [SteamID64](https://www.steamidfinder.com/) of the Steam Account you want to be in-Game Admin.
@@ -359,7 +387,7 @@ This is my first docker project. If you need more information, find a bug or mis
 
 
 ### Timeline
-30.December 2021 - n0ri; activate the wiki and remove the Wall of text from the Readme.   
+07.January 2022 - n0ri; Add example files, make Quick Start - tl;dr   
 29.December 2021 - n0ri; Added the RCON with ISRT, Remove RCON from start script, added it to the ```Game.ini```.  
 28.December 2021 - [n0ri](https://github.com/N0rimaki) joined as a contributor. Thank you very much for updating the documentation, all the testing and for your inputs. The documentation is now cleaner and easier to get startet. Now documented watchtower run command and beginner friendly info on how to manage the container.  
 27.December 2021 - I made the script a bit easier (I will continue to make it easier and document a simpler version for watchtower).  
