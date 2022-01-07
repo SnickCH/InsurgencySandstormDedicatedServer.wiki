@@ -31,7 +31,7 @@ All you need to know for the quick start, read the rest another day. It's okay!
 ### 1. You need a Linux Host for the docker container
 
 For this example the Linux-user ist _gameadmin_ and the game-root-folder is _/home/gameadmin/insurgeny/_   
-Server [requirements](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/wiki/requirements#server)   
+Server [requirements](#Where to run the Docker Container)   
 
 
 ### 2. Copy the Example
