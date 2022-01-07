@@ -17,7 +17,8 @@ bAllowConsoleCommands=True
 [4](#4)
 [5](#5)
 .    
-[create an anchor](#some-markdown-heading)
+See! Easy: [Go to Real Cool Heading section](#real-cool-heading)  
+
 
 
 
@@ -129,8 +130,11 @@ bAllowConsoleCommands=True
 .
 
 .   
-#some markdown heading    
-#some-markdown-heading
+
+
+   
+#Real Cool Heading  
+This is a real cool heading with some real cool content.
 
 
 .
