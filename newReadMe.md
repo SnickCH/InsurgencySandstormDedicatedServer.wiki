@@ -85,9 +85,8 @@ Type the command in the console to start the server. [Troubleshooting](#Troubles
 . start_survival.sh
 ```
 ---
-
-## Where to run the Docker Container 🐳
 <a name="requirements"></a>
+## Where to run the Docker Container 🐳
 
 We recommand a Linux Server eg. Ubuntu Server. 
 
