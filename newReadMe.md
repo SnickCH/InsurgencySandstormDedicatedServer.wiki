@@ -1,10 +1,21 @@
 ![](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/blob/master/sandstorm-logo.png)
 [![DockerHub Badge](http://dockeri.co/image/snickch/insurgencysandstormdedicatedserver)](https://hub.docker.com/r/snickch/insurgencysandstormdedicatedserver/)
 
-## Insurgency Sandstorm – customisable dedicated server
+## Insurgency Sandstorm – customisable dedicated server 🎮 🐳
 This repository contains a docker image with a dedicated server for Insurgency Sandstorm (vanilla) that you can fully customise to your need for coop and PVP servers. 
 
-This image will be build daily (since July 2020) so you don’t have to update anything inside a container. I tried to build the image as “best-practice” as possible and to document everything for you. If you have any questions or suggetions please feel free open an [issue](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/issues).
+Key features 
+- Daily updated image
+- Ready to use (no additonal downloads needed for vanilla server, only mods download)
+- Mody are fully supported and working
+- Scripts for easy starts, automated image update (*1) and game config examples provided
+- Project with acive maintainers (N0rimaki, Snick) if you have questions or suggestions
+- Nothing to update inside the container (*1)
+- Update process in the focus: new game server should be up & running <1min (*1)
+
+(*1) The container way: dont update anything inside the container. Just use the newest image. Therefore you don't have to worry about failed updates or missing libraries etc., we do the work for you. 
+
+If you have any questions or suggetions please feel free open an [issue](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/issues).
 shortened URL to the Project: https://git.io/Jyujj
 
 
@@ -59,23 +70,25 @@ mod.io API-Key https://mod.io/apikey/
 
 in _[Game.ini](https://github.com/SnickCH/InsurgencySandstormDedicatedServer/blob/master/Examples/Survival_Mods/Game.ini)_   
 ```Password``` for Rcon   
-```ServerHostname```
+```ListenPort``` for Rcon   
+```ServerHostname```   
+
 
 ### 6. make a Port Fowarding
 
-Setup a Port Fowarding for these Ports ```GAMEPORT``` ```QUERRYPORT```
+Setup a Port Fowarding for these Ports ```GAMEPORT``` ```QUERRYPORT``` on your Router/Firewall
 
 ### 7. Start the Server
 
-Type the command in the console to start the server.
+Type the command in the console to start the server. [Troubleshooting](#Troubleshooting)
 ```console 
-start_survival.sh
+. start_survival.sh
 ```
 ---
 
-## Where to run the Docker Container
+## Where to run the Docker Container 🐳
 
-We recommand a Linux Server eg. Ubuntu Server.
+We recommand a Linux Server eg. Ubuntu Server. 
 
 ## General Docker info and commands for beginners
 
