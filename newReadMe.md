@@ -31,7 +31,7 @@ All you need to know for the quick start, read the rest another day. It's okay!
 ### 1. You need a Linux Host for the docker container
 
 For this example the Linux-user ist _gameadmin_ and the game-root-folder is _/home/gameadmin/insurgeny/_   
-Server [requirements](#Where to run the Docker Container)   
+Server [requirements](#requirements)   
 
 
 ### 2. Copy the Example
@@ -87,6 +87,7 @@ Type the command in the console to start the server. [Troubleshooting](#Troubles
 ---
 
 ## Where to run the Docker Container 🐳
+<a name="requirements"></a>
 
 We recommand a Linux Server eg. Ubuntu Server. 
 
